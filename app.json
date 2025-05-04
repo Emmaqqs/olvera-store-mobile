@@ -37,6 +37,13 @@
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "93e82510-df15-42a5-bbbb-13d828764052"
+      }
+    },
+    "owner": "emmaqso"
   }
 }
