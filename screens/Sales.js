@@ -16,7 +16,7 @@ const numColumns = 3;
 const CARD_WIDTH = width / numColumns - 24;
 
 const SUPABASE_URL = `${process.env.EXPO_PUBLIC_SUPABASE_URL}/rest/v1/productos`;
-const API_KEY = process.env.EXPO_PUBLIC_SUPABASE_ANON_KEY; // Oculta la clave si es pública
+const API_KEY = process.env.EXPO_PUBLIC_SUPABASE_ANON_KEY;
 const HEADERS = {
   apikey: API_KEY,
   Authorization: `Bearer ${API_KEY}`,

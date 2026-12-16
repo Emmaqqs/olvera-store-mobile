@@ -5,7 +5,7 @@ import tw from "tailwind-react-native-classnames";
 
 // Tu API
 const API_URL = `${process.env.EXPO_PUBLIC_SUPABASE_URL}/rest/v1/ventas`;
-const API_KEY = process.env.EXPO_PUBLIC_SUPABASE_ANON_KEY; // Acortado por privacidad
+const API_KEY = process.env.EXPO_PUBLIC_SUPABASE_ANON_KEY;
 
 const HEADERS = {
   apikey: API_KEY,
